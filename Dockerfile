@@ -28,9 +28,9 @@ RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
     && apt-get install -y --no-install-recommends nodejs \
     && rm -rf /var/lib/apt/lists/*
 
-# Install reviewer CLIs at the existing versions.
-ARG CLAUDE_CODE_VERSION=2.1.286
-ARG CODEX_VERSION=0.159.3
+# Install reviewer CLIs. Old versions reject newer models, so bump these with the models.
+ARG CLAUDE_CODE_VERSION=2.1.358
+ARG CODEX_VERSION=0.180.0
 ARG OPENCODE_VERSION=1.18.34
 ARG PI_VERSION=0.73.1
 # Claude and OpenCode need postinstall scripts to link their native binaries.
