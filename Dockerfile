@@ -24,11 +24,11 @@ RUN curl -fsSL https://deb.nodesource.com/setup_22.x | bash - \
     && rm -rf /var/lib/apt/lists/*
 
 # Install Claude CLI
-ARG CLAUDE_CODE_VERSION=2.1.286
+ARG CLAUDE_CODE_VERSION=2.1.358
 RUN npm install -g @anthropic-ai/claude-code@${CLAUDE_CODE_VERSION}
 
 # Install Codex CLI
-ARG CODEX_VERSION=0.159.3
+ARG CODEX_VERSION=0.180.0
 RUN npm install -g @openai/codex@${CODEX_VERSION}
 
 # Install OpenCode CLI
